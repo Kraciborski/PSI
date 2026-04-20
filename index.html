@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Product preview card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f2ebe3;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100%;
+    }
+    .karta {
+      display: flex;
+      max-width: 600px;
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .zdj {
+      background: url('image-product-desktop.jpg') no-repeat center/cover;
+      width: 100%;
+    }
+    .zawartosc {
+      padding: 32px;
+      width: 50%;
+    }
+    .kategoria {
+      letter-spacing: 3px;
+      color: gray;
+      font-size: 13px;
+    }
+    .tytul {
+      font-size: 29px;
+      margin: 16px 0;
+    }
+    .opis {
+      color: gray;
+      line-height: 1.5;
+      font-size: 14px;
+    }
+    .cena {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin: 24px 0;
+    }
+    .nowa {
+      color: #3c8067;;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .stara {
+      text-decoration: line-through;
+      color: gray;
+    }
+    .guzik {
+      width: 100%;
+      padding: 13px;
+      border: none;
+      border-radius: 8px;
+      background: #3c8067;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .guzik:hover {
+      background: #1a4032;
+    }
+    @media (max-width: 600px) {
+      .karta {
+        flex-direction: column;
+        margin: 16px;
+      }
+      .zdj {
+        width: 100%;
+        height: 250px;
+        background: url('image-product-mobile.jpg') no-repeat center/cover;
+      }
+      .zawartosc {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="karta">
+  <div class="zdj"></div>
+  <div class="zawartosc">
+
+  <p class="kategoria">Perfume</p>
+
+  <h1 class="tytul">Gabrielle Essence Eau De Parfum</h1>
+
+  <p class="opis">A floral, solar and voluptuous interpretation composed by Olivier Polge, 
+  Perfumer-Creator for the House of CHANEL.</p>
+
+<div class="cena">
+  <span class="nowa">$149.99</span>
+  <span class="stara">$169.99</span>
+</div>
+
+  <button class="guzik">Add to Cart</button>
+  </div>
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Kacper Raciborski</a>.
+  </footer>
+</body>
+</html>
